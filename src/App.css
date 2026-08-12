@@ -1,0 +1,71 @@
+.app {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  text-align: left;
+}
+
+h1 {
+  margin: 0 0 12px;
+  font-size: 32px;
+}
+
+.meta {
+  margin: 0 0 20px;
+}
+
+.composer {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.composer select,
+.composer input,
+.composer button {
+  font: inherit;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.composer button {
+  background: var(--text-h);
+  color: var(--bg);
+  cursor: pointer;
+}
+
+.log {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px;
+}
+
+.log h2 {
+  margin: 0 0 10px;
+  font-size: 20px;
+}
+
+.empty {
+  margin: 0;
+  opacity: 0.8;
+}
+
+.log pre {
+  margin: 0 0 10px;
+  background: var(--code-bg);
+  border-radius: 8px;
+  padding: 10px;
+  overflow-x: auto;
+}
+
+.log pre:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 640px) {
+  .composer {
+    grid-template-columns: 1fr;
+  }
+}
